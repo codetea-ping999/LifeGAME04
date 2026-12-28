@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" font-family="Arial,sans-serif" font-weight="bold"><title>blinker · illustrative board</title>
+<rect x="0" y="0" width="1000" height="340" rx="0" fill="#0c2030"/>
+<text x="64" y="51" font-size="21" fill="#bff6ee">GENERATION   00</text>
+<rect x="64" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="64" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="64" y="168" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="64" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="64" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="107" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="107" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="107" y="168" width="38" height="38" rx="6" fill="#53e4bd"/>
+<rect x="107" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="107" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="150" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="150" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="150" y="168" width="38" height="38" rx="6" fill="#53e4bd"/>
+<rect x="150" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="150" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="193" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="193" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="193" y="168" width="38" height="38" rx="6" fill="#53e4bd"/>
+<rect x="193" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="193" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="236" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="236" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="236" y="168" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="236" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="236" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<text x="306" y="200" font-size="46" fill="#fff">→</text>
+<text x="395" y="51" font-size="21" fill="#bff6ee">GENERATION   01</text>
+<rect x="395" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="395" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="395" y="168" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="395" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="395" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="438" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="438" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="438" y="168" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="438" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="438" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="481" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="481" y="125" width="38" height="38" rx="6" fill="#ffca67"/>
+<rect x="481" y="168" width="38" height="38" rx="6" fill="#ffca67"/>
+<rect x="481" y="211" width="38" height="38" rx="6" fill="#ffca67"/>
+<rect x="481" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="524" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="524" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="524" y="168" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="524" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="524" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="567" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="567" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="567" y="168" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="567" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="567" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<text x="637" y="200" font-size="46" fill="#fff">→</text>
+<text x="726" y="51" font-size="21" fill="#bff6ee">GENERATION   02</text>
+<rect x="726" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="726" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="726" y="168" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="726" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="726" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="769" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="769" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="769" y="168" width="38" height="38" rx="6" fill="#53e4bd"/>
+<rect x="769" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="769" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="812" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="812" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="812" y="168" width="38" height="38" rx="6" fill="#53e4bd"/>
+<rect x="812" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="812" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="855" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="855" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="855" y="168" width="38" height="38" rx="6" fill="#53e4bd"/>
+<rect x="855" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="855" y="254" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="898" y="82" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="898" y="125" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="898" y="168" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="898" y="211" width="38" height="38" rx="6" fill="#244256"/>
+<rect x="898" y="254" width="38" height="38" rx="6" fill="#244256"/>
+</svg>
